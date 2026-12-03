@@ -22,6 +22,9 @@ Install the dependencies: (listed in package.json file)
 npm install
 # or
 npm i
+
+Note: 'node_modules' folder is created. 
+without this folder application will not run.
 ```
 
 
@@ -38,15 +41,12 @@ pnpm dev
 
 
 Open  
-http://localhost:3000 or  
-http://host-ipaddress:3000   
+http://localhost:3000    
+(or)     
+http://host-ip:3000      
 with your browser to see the result.
 
-You can start editing the Home page by modifying
-
-```bash
-app/page.js
-```
+You can start editing the Home page by modifying 'app/page.js'
 
 The page auto-updates as you edit the file.
 
