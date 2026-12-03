@@ -1,3 +1,5 @@
+#set host-ipaddress in file 'nginx.conf'
+
 services:
 
   nextjs-app:
