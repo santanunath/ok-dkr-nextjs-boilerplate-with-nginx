@@ -2,14 +2,14 @@
 
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Tech Stack
+## Tech Stack used
 - Nextjs (v13.4.12) Reactjs (v18.2.0")
 - Nodejs (which version, see in Dockerfile)
 - Nginx proxy server 
       
 ## Nextjs v13.4/14/15 application structure 
 'public' and 'app' folders are created automatically.   
-- all 'pages' in nextjs must be defined inside folder /app/
+- all 'pages' must be defined inside folder /app/
 - default Home page (page.js) is define inside folder /app/
 - You can start editing the Home page by modifying 'app/page.js'
 
