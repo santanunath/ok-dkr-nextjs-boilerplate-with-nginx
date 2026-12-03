@@ -1,9 +1,9 @@
-### Tested: ok (in RPi3b+)
+### Tested: ok (in Pi3b+)
 
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app)
 
 ## Tech Stack used
-- Nextjs (v13.4.12) Reactjs (v18.2.0")
+- Nextjs (v13.4.12) Reactjs (v18.2.0)
 - Nodejs (which version, see in Dockerfile)
 - Nginx proxy server 
       
@@ -37,7 +37,10 @@ pnpm dev
 
 
 
-Open [http://localhost:3000](http://localhost:3000) or [http://host_ip:3000](http://rpi_ip:3000) with your browser to see the result.
+Open  
+http://localhost:3000 or  
+http://host-ipaddress:3000   
+with your browser to see the result.
 
 You can start editing the Home page by modifying
 
@@ -75,7 +78,7 @@ if application is running without Nginx
 proxy, then..  
 Open  
 http://localhost:3000  (or)    
-http://host-ip:3000   
+http://host-ipaddress:3000   
 with your browser to see the result. 
     
      
@@ -83,7 +86,7 @@ if application is running with Nginx
 proxy, then..  
 Open  
 http://localhost   (or)     
-http://host-ip
+http://host-ipaddress
 ```
 
 ## How to view list of running containers with details
@@ -116,4 +119,5 @@ $ cd ..
 $ ls -l
 $ sudo rm -r docker-nextjs-boilerplate-app/
 $ ls -l
+
 ```
