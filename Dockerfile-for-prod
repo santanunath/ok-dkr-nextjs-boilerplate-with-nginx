@@ -1,4 +1,4 @@
-    # Stage 1: Build the Nextjs application
+    # Stage1: Build the Nextjs application
     FROM node:alpine AS builder
     WORKDIR /myapp
     COPY package*.json  ./
@@ -6,7 +6,7 @@
     COPY . .
     RUN npm run build
 
-    # Stage 2: Create the production image
+    # Stage2: Create the production image
     FROM node:alpine AS runner
     WORKDIR /myapp
     ENV NODE_ENV production
